@@ -1,5 +1,5 @@
 primary_name: "Sean T. Bresnahan"
-secondary_name: ""
+secondary_name: "Evolution, environment, and gene regulation in the placenta"
 navbar_name: "Sean T. Bresnahan"
 
 positions:
@@ -17,19 +17,18 @@ bluesky: seantbres.bsky.social
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a computational geneticist studying the evolutionary and developmental origins
-    of health and disease. I investigate how parental genomes and prenatal environments
-    shape gene regulation and development. My interests span evolutionary biology, molecular
-    genetics, and environmental health. The placenta brings these interests together:
-    it supports fetal development while mediating interactions between maternal and
-    offspring genomes and the prenatal environment. I ask how the evolutionary origins
-    of its regulatory systems help explain variation in development and responses to
-    conditions during pregnancy.
+    I am a computational geneticist. I study how parental genomes and prenatal environments
+    shape development, with the placenta as my primary system. Maternal, paternal, and fetal
+    genomes overlap but are not identical in their interests, and the placenta is where those
+    interests meet in gene regulation.
   </p>
   <p>
-    My research combines computational methods and functional genomics to connect genetic
-    variation to molecular function across diverse gene-regulatory mechanisms, including
-    imprinting, transposon exonization, and splicing.
+    Gene-level analysis averages over transcript isoforms, the layer of regulation most
+    responsive to environmental conditions. I build variant-to-function methods at isoform
+    resolution to capture it, including the first placenta-specific long-read transcriptome
+    reference (<em>Nature Communications</em>, 2026) and
+    <a href="https://github.com/sbresnahan/iconic" target="_blank">ICONIC</a>, an R package
+    for causal inference in observational multi-omics.
   </p>
   <p>
     I am an Associate Data Scientist in the
@@ -39,7 +38,7 @@ short_bio: >-
     <a href="http://scheet.org" target="_blank">Dr. Paul Scheet</a>.
   </p>
   <p>
-    I am currently seeking tenure-track Assistant Professor positions.
+    I am on the 2026&ndash;27 faculty market for tenure-track Assistant Professor positions.
   </p>
 
 portrait_url: /assets/images/photos/profile_small.jpg
