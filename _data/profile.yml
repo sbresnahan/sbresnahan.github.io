@@ -18,17 +18,16 @@ short_bio_text_justify: false
 short_bio: >-
   <p>
     I am a computational geneticist. I study how parental genomes and prenatal environments
-    shape development, with the placenta as my primary system. Maternal, paternal, and fetal
-    genomes overlap but are not identical in their interests, and the placenta is where those
-    interests meet in gene regulation.
+    shape development, with the placenta as my primary system. My work connects
+    parent-of-origin regulation with questions about placental function and fetal growth.
   </p>
   <p>
-    Gene-level analysis averages over transcript isoforms, the layer of regulation most
-    responsive to environmental conditions. I build variant-to-function methods at isoform
-    resolution to capture it, including the first placenta-specific long-read transcriptome
-    reference (<em>Nature Communications</em>, 2026) and
+    Gene-level analyses can obscure differences in the regulation of transcript isoforms.
+    I develop variant-to-function approaches at isoform resolution. My work includes
+    leading development of a placenta-specific long-read transcriptome reference
+    (<em>Nature Communications</em>, 2026) and developing
     <a href="https://github.com/sbresnahan/iconic" target="_blank">ICONIC</a>, an R package
-    for causal inference in observational multi-omics.
+    for causal and mediation analyses with sensitivity diagnostics in observational multi-omics.
   </p>
   <p>
     I am an Associate Data Scientist in the

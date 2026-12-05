@@ -5,7 +5,7 @@ navbar_title: Software
 container_class: container-xl
 ---
 
-{% assign cards_by_group = site.showcase | sort: "date" | reverse | where: "show", true | group_by_exp: "item", "item.group" %}
+{% assign cards_by_group = site.showcase | where: "show", true | sort: "order" | group_by_exp: "item", "item.group" %}
 
 {% for group in cards_by_group %}
 <div class="row grid mb-4">
