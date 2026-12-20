@@ -206,48 +206,38 @@
         <article class="card border-0 shadow-sm bg-white research-page mt-3 mt-md-0">
             <div class="card-body p-4">
                 <h1 class="h3 mb-1">Research</h1>
-                <p class="lead mb-3">How genetic variation and maternal conditions shape placental gene regulation and development</p>
+                <p class="lead mb-3">Regulatory variation in plasticity and disease susceptibility</p>
                 <p>
-                    My research asks how inherited variation and maternal conditions influence
-                    placental transcript regulation, and which regulatory changes contribute to
-                    placental function and fetal growth.
+                    Most complex-trait genetic associations are noncoding, yet bulk
+                    <em>cis</em>-expression mediates only a small fraction of common-variant
+                    heritability. Standard analyses average across cell states, parental alleles,
+                    and RNA isoforms, masking context-dependent regulatory effects.
                 </p>
                 <p>
-                    My developing program combines long-read transcriptomics, statistical genetics,
-                    and causal-inference methods to prioritize candidate mechanisms for experimental
-                    testing. Evolutionary questions about parent-of-origin regulation help guide this work.
+                    I study placental regulation under metabolic and chemical challenge through
+                    three linked stages: <strong>Measurement</strong>, <strong>Context</strong>,
+                    and <strong>Translation</strong>.
                 </p>
 
-                <section class="research-section" id="environment">
-                    <span id="maternal-fetal" aria-hidden="true"></span>
-                    <h2 class="h4">How do prenatal environments reshape placental gene regulation and offspring health?</h2>
+                <section class="research-section" id="measurement">
+                    <h2 class="h4">Measurement</h2>
                     <div class="research-section-stack">
                         <div>
                             <p>
-                                I led development of a placenta-specific long-read transcriptome reference
-                                and study associations between placental transcription, maternal metabolic
-                                conditions, environmental exposures, and birth outcomes. I now co-coordinate
-                                an ongoing international, multi-ancestry effort to map genetic regulation
-                                across multiple RNA traits. This work aims to identify regulatory differences
-                                that gene-level summaries can obscure and prioritize transcripts for
-                                functional testing.
-                            </p>
-                            <p>
-                                A second question is attribution: how can we distinguish inherited fetal
-                                contributions from indirect maternal genetic influences? I am developing
-                                family-based approaches using transmitted and nontransmitted genotypes
-                                to address this question. In parallel, I develop
-                                <a href="https://github.com/sbresnahan/iconic">ICONIC</a> to estimate effects
-                                and examine sensitivity to assumptions in observational multi-omics using
-                                genetic instruments and negative controls. I plan transcript-specific
-                                perturbation and rescue experiments in placental organoid models to test
-                                selected candidate mechanisms.
+                                Transcriptome reference choice directly shapes downstream eQTL and TWAS
+                                discoveries, and gene-level totals can obscure opposing isoform effects.
+                                Using paired long- and short-read RNA sequencing across term placentas, I
+                                led development of a placenta-specific transcriptome reference that resolves
+                                substantial isoform complexity, reduces quantification uncertainty, and
+                                sharpens mediation estimates linking gestational diabetes mellitus (GDM) to
+                                birth weight. In collaborative cancer genomics studies, we apply the same
+                                isoform-resolved framework to breast and pan-cancer cohorts.
                             </p>
                         </div>
                         <figure class="research-art">
-                            <a href="/assets/images/research/research_maternal_placental_health_v2.png" aria-label="View the prenatal environment and offspring health illustration at full size">
-                                <img src="/assets/images/research/research_maternal_placental_health_v2.png"
-                                     alt="Maternal genetics and prenatal exposures connect to placental regulation; fetal genetics connect to placental regulation and offspring health. A solid arrow denotes inheritance, while dashed arrows mark pathways under investigation."
+                            <a href="/assets/images/research/measurement.jpeg" aria-label="View the Measurement graphical abstract at full size">
+                                <img src="/assets/images/research/measurement.jpeg"
+                                     alt="Measurement: Isoform-Resolved Placental Transcriptomics. Resolving short-read ambiguity vs. full-length sequencing and reference impact."
                                      width="1536" height="1024" loading="lazy">
                             </a>
                         </figure>
@@ -255,54 +245,92 @@
                     <p class="small font-weight-bold mb-1">Selected work</p>
                     <ul class="research-links small">
                         <li><a href="https://doi.org/10.1038/s41467-026-71303-4">Long-read assembly of the placental transcriptome</a> &mdash; Nature Communications, 2026</li>
-                        <li><a href="https://doi.org/10.1021/EHP.6c00646">Transplacental PFAS transfer and placental transcriptional networks</a> &mdash; Environmental Health Perspectives, 2026</li>
-                        <li><a href="https://doi.org/10.64898/2026.08.26.26361466">ICONIC: causal-inference methods and diagnostics for multi-omics</a> &mdash; preprint, 2026; <a href="https://github.com/sbresnahan/iconic">software</a></li>
-                    </ul>
-                    <p class="small font-weight-bold mt-3 mb-1">Related cancer genomics and methods</p>
-                    <ul class="research-links small">
+                        <li><a href="https://doi.org/10.1038/s41588-026-02827-0">Quantification, eQTL replicability, colocalization, and TWAS</a> &mdash; Nature Genetics, 2026</li>
                         <li><a href="https://doi.org/10.1038/s41416-025-03141-y">Isoform-level analyses of six cancers</a> &mdash; British Journal of Cancer, 2025</li>
                         <li><a href="https://doi.org/10.64898/2026.03.22.713514">Long-read transcript assemblies and breast cancer risk</a> &mdash; preprint, 2026</li>
-                        <li><a href="https://doi.org/10.1038/s41588-026-02827-0">Quantification, eQTL replicability, colocalization, and TWAS</a> &mdash; Nature Genetics, 2026</li>
                     </ul>
                 </section>
 
-                <section class="research-section" id="evolution">
-                    <h2 class="h4">How does conflict between parental genomes shape gene regulation?</h2>
+                <section class="research-section" id="context">
+                    <span id="environment" aria-hidden="true"></span>
+                    <span id="maternal-fetal" aria-hidden="true"></span>
+                    <span id="evolution" aria-hidden="true"></span>
+                    <h2 class="h4">Context</h2>
                     <div class="research-section-stack">
                         <div>
                             <p>
+                                Prenatal exposures and parental origin alter how genetic variation is
+                                expressed. Integrating maternal and cord blood PFAS measurements with term
+                                placental RNA-seq and placental explants showed that stratifying by
+                                transplacental transfer efficiency separates maternal and fetal exposure
+                                mediator networks, with co-expression hubs showing larger indirect effects
+                                on birth weight than standard differential-expression hits.
+                            </p>
+                            <p>
+                                Two ongoing studies extend this work: co-coordinating a multi-ancestry
+                                atlas of placental genetic regulation across 11 PACE cohorts (2,672
+                                placentas) to test whether GDM and pre-pregnancy BMI modify placental
+                                xQTLs, and characterizing PFAS-associated parent-of-origin isoform
+                                regulation and child outcomes across GUSTO trios and ELGAN mother&ndash;offspring
+                                duos (NIEHS R21ES039048).
+                            </p>
+                            <p>
                                 My doctoral research used reciprocal honey bee crosses, allele-specific
-                                RNA sequencing, and chromatin profiling to test predictions about
-                                parent-of-origin regulation of caste and social behavior. Some observed
-                                biases were consistent with kinship-theory predictions, while the
-                                underlying mechanisms remain unresolved. These studies motivate my
-                                comparative questions about how parent-of-origin regulation evolves and
-                                how it responds to developmental and environmental context. In placental
-                                systems, I ask whether imprinting, transcript structure, and
-                                transposable-element-derived regulation help explain differences among
-                                lineages and responses to prenatal conditions.
+                                RNA sequencing, and chromatin profiling to test kinship-theory predictions
+                                of parent-of-origin regulation in caste determination and social behavior.
+                                That experimental foundation informs how I separate parental origin,
+                                genetic background, and environmental context in human perinatal cohorts.
                             </p>
                         </div>
                         <figure class="research-art">
-                            <a href="/assets/images/research/research_nutritive_evolution_v2.png" aria-label="View the evolution of animal nutritive tissues illustration at full size">
-                                <img src="/assets/images/research/research_nutritive_evolution_v2.png"
-                                     alt="Conceptual questions about resource allocation across a placental interface, parent-of-origin regulation, and regulatory innovation, alongside mouse and fish silhouettes for comparative placentation."
+                            <a href="/assets/images/research/context.jpeg" aria-label="View the Context graphical abstract at full size">
+                                <img src="/assets/images/research/context.jpeg"
+                                     alt="Context: Environmental and Maternal Modifiers of Placental Regulation. Connecting prenatal challenges, cellular & genetic context, and regulatory network outcomes."
                                      width="1536" height="1024" loading="lazy">
                             </a>
                         </figure>
                     </div>
                     <p class="small font-weight-bold mb-1">Selected work</p>
                     <ul class="research-links small">
+                        <li><a href="https://doi.org/10.1021/EHP.6c00646">Transplacental PFAS transfer and placental transcriptional networks</a> &mdash; Environmental Health Perspectives, 2026</li>
                         <li><a href="https://doi.org/10.1186/s13059-025-03628-0">Intragenomic conflict and queen–worker caste determination</a> &mdash; Genome Biology, 2025</li>
                         <li><a href="https://doi.org/10.1111/mec.17145">Kinship theory and variation in altruistic behavior</a> &mdash; Molecular Ecology, 2023</li>
                         <li><a href="https://doi.org/10.1186/s12864-023-09411-4">Parent-of-origin effects in honey bee aggression</a> &mdash; BMC Genomics, 2023</li>
+                    </ul>
+                </section>
+
+                <section class="research-section" id="translation">
+                    <h2 class="h4">Translation</h2>
+                    <div class="research-section-stack">
+                        <div>
+                            <p>
+                                Translating observational associations into testable molecular hypotheses
+                                requires explicit control of unmeasured confounding. I develop
+                                <a href="https://github.com/sbresnahan/iconic">ICONIC</a>, an R package
+                                combining multi-omic genetic instruments, negative controls, diagnostics,
+                                and sensitivity analysis for causal mediation. Alongside open software, I
+                                release reusable transcriptome references and multi-ancestry regulatory
+                                catalogs to prioritize confounding-adjusted, isoform-resolved candidates
+                                for functional follow-up.
+                            </p>
+                        </div>
+                        <figure class="research-art">
+                            <a href="/assets/images/research/translation.jpeg" aria-label="View the Translation graphical abstract at full size">
+                                <img src="/assets/images/research/translation.jpeg"
+                                     alt="Translation: Causal Inference and Target Prioritization. Causal mediation framework, confounding control with ICONIC, and target prioritization with experimental validation."
+                                     width="1536" height="1024" loading="lazy">
+                            </a>
+                        </figure>
+                    </div>
+                    <p class="small font-weight-bold mb-1">Selected work</p>
+                    <ul class="research-links small">
+                        <li><a href="https://doi.org/10.64898/2026.08.26.26361466">ICONIC: causal-inference methods and diagnostics for multi-omics</a> &mdash; preprint, 2026; <a href="https://github.com/sbresnahan/iconic">software</a></li>
                     </ul>
                 </section>
             </div>
         </article>
     </div>
 </div>
-
     </div>
     <footer class="footer border-top py-2 mt-5 bg-white small">
     <div class="container-lg">

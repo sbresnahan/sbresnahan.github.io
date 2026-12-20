@@ -1,5 +1,5 @@
 primary_name: "Sean T. Bresnahan"
-secondary_name: "Evolution, environment, and gene regulation in the placenta"
+secondary_name: "Measurement, context, and translation in perinatal genomics"
 navbar_name: "Sean T. Bresnahan"
 
 positions:
@@ -17,17 +17,17 @@ bluesky: seantbres.bsky.social
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a computational geneticist. I study how parental genomes and prenatal environments
-    shape development, with the placenta as my primary system. My work connects
-    parent-of-origin regulation with questions about placental function and fetal growth.
+    I am a computational geneticist working at the intersection of molecular epidemiology
+    and methods development. I study how regulatory variation and prenatal environments
+    shape plasticity and disease susceptibility, with the placenta as my primary system.
   </p>
   <p>
-    Gene-level analyses can obscure differences in the regulation of transcript isoforms.
-    I develop variant-to-function approaches at isoform resolution. My work includes
-    leading development of a placenta-specific long-read transcriptome reference
-    (<em>Nature Communications</em>, 2026) and developing
+    My work is organized around measurement, context, and translation: resolving
+    full-length RNA isoforms with a placenta-specific long-read reference
+    (<em>Nature Communications</em>, 2026), testing how metabolic and chemical exposures
+    modify placental regulation, and developing
     <a href="https://github.com/sbresnahan/iconic" target="_blank">ICONIC</a>, an R package
-    for causal and mediation analyses with sensitivity diagnostics in observational multi-omics.
+    for causal and mediation analysis with confounding diagnostics in observational multi-omics.
   </p>
   <p>
     I am an Associate Data Scientist in the
